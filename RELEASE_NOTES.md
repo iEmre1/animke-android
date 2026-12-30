@@ -1,3 +1,3 @@
-- Otomatik sonraki bölüm, Otomatik Tam Ekran açıksa doğrudan yatay tam ekranda başlıyor
-- Videoda kaydırma artık bölümü sarmıyor; uygulamadan geri jestiyle çıkmak kolaylaştı
-- Küçük iyileştirmeler
+- Uygulamanın simgesi yenilendi
+- Yeni mobil arayüz: alt menüde Listem ve Hesap, ana sayfada İzlemeye Devam Et en üstte
+- İndirilen bölümlere üst çubuktan tek dokunuşla ulaşılıyor
